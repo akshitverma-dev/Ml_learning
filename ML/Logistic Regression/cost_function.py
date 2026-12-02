@@ -11,8 +11,8 @@ def cost_function(X, y, w, b):
         
         if y[i] == 1:
             loss = (-1)*(np.log(f_wb[i]))
-            cost += loss
         else:
             loss = (-1)*(np.log(1-f_wb[i]))
-            cost += loss
+        cost += loss    
+    cost/=m
     return cost
