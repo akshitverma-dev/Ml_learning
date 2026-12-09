@@ -1,100 +1,69 @@
-# AI & Machine Learning Journey
+# Machine Learning Learning Log (`Ml_learning`)
 
-A living repository documenting my progression from classical Machine Learning fundamentals to Deep Learning, PyTorch, and building Large Language Models from scratch.
+A hands-on repository tracking my journey through machine learning—moving from foundational algorithms built from scratch in NumPy to applied machine learning and deep learning using **Scikit-Learn** and **PyTorch**.
 
-Instead of treating ML libraries as black boxes, the focus of this repo is **first-principles implementation**—writing core algorithms, cost functions, and optimization loops from scratch in Python/NumPy before scaling up to frameworks like Scikit-Learn and PyTorch.
+---
 
-## Learning Roadmap
+## Primary Curriculum & Resources
 
-### Phase 1: Classical Machine Learning Foundations *(In Progress)*
+* **Current Primary Book:** *Machine Learning with PyTorch and Scikit-Learn* by Sebastian Raschka, Yuxi (Hayden) Liu, and Vahid Mirjalili
+* **Prior Foundations:** Andrew Ng's *Machine Learning Specialization* (Supervised ML: Linear & Logistic Regression, Gradient Descent, Feature Scaling)
 
-* **Andrew Ng — Machine Learning Specialization (Coursera)**
-  * [x] Course 1, Week 1: Univariate Linear Regression, Cost Functions, & Gradient Descent
-  * [x] Course 1, Week 2: Multiple Linear Regression, Vectorization, & Feature Scaling
-  * [ ] Course 1, Week 3: Logistic Regression, Classification, & Regularization
-  * [ ] Course 2: Advanced Learning Algorithms (Neural Networks, Decision Trees, XGBoost)
-  * [ ] Course 3: Unsupervised Learning, Recommenders, & Reinforcement Learning
-* **Data Manipulation & EDA**
-  * [ ] Kaggle Pandas & Data Cleaning Drills
-
-### Phase 2: Deep Learning & PyTorch *(Planned)*
-
-* **Learn PyTorch for Deep Learning (Daniel Bourke)**
-  * [ ] PyTorch Tensors & Workflows
-  * [ ] Neural Network Classification & Computer Vision (CNNs)
-  * [ ] Custom Datasets, Transfer Learning, & Experiment Tracking
-
-### Phase 3: Transformers & LLMs from Scratch *(Planned)*
-
-* **Andrej Karpathy — Neural Networks: Zero to Hero**
-  * [ ] Micrograd (Autograd Engine from Scratch)
-  * [ ] Makemore (Character-Level Language Models & Backprop)
-  * [ ] Building a GPT (Self-Attention & Transformer Architecture)
-* **Sebastian Raschka — Build an LLM from Scratch**
-  * [ ] Tokenization, Embeddings, Pretraining, & Fine-Tuning
-
-### Phase 4: End-to-End Projects & Scaling *(Planned)*
-
-* [ ] Custom Data Pipelines (Scraping, Cleaning, & Tokenizing Large Datasets)
-* [ ] Training & Deploying Original Models
+---
 
 ## Repository Structure
 
 ```text
 Ml_learning/
 ├── ML/
-│   ├── Linear_Regression/       # Univariate & Multivariable Linear Regression, Gradient Descent, Feature Scaling
-│   ├── Logistic_Regression/     # (Upcoming) Binary Classification & Regularization
-│   ├── Neural_Networks/         # (Upcoming) Course 2: Forward/Backprop & Tree Ensembles
-│   └── Unsupervised_RL/         # (Upcoming) Course 3: Clustering, Recommenders & RL
-├── Pandas_and_EDA/              # (Upcoming) Data Cleaning & Analysis Drills
-├── PyTorch_Deep_Learning/       # (Upcoming) Deep Learning & Computer Vision
-├── LLMs_From_Scratch/           # (Upcoming) Micrograd, Makemore & GPT
-├── Projects/                    # (Upcoming) End-to-End ML/AI Projects
+│   ├── Linear_Regression/
+│   │   ├── linear regression.py
+│   │   ├── mulivariable_linear_regression.py
+│   │   ├── Car Age vs. Resale Value.py
+│   │   ├── Raw Square Feet vs. Price.py
+│   │   ├── Study Hours vs. Exam Score.py
+│   │   ├── Synthetic Noisy Dataset.py
+│   │   ├── The FPS Predictor.py
+│   │   ├── The Study Session Metric.py
+│   │   ├── thermal_throtling_numpy.py
+│   │   ├── thermal_throtling_scikit-learn.py
+│   │   └── using_Scikit_learn.py
+│   ├── Logistic Regression/
+│   │   └── cost_function.py
+│   └── Perceptron/
+│       └── ...
 └── README.md
 ```
 
-## From-Scratch Implementations Log
+---
 
-| Topic | Implementation | Key Concepts Practiced | Status |
-| :--- | :--- | :--- | :--- |
-| **Linear Regression (1D)** | Pure NumPy | MSE Cost Function, Batch Gradient Descent, Simultaneous Updates | Done |
-| **Gradient Descent Behavior** | Custom Experiments | Negative Slopes, Noisy Data Convergence, Learning Rate Overflow | Done |
-| **Feature Scaling** | Z-Score Normalization | Taming Exploding Gradients, Unscaling Learned Parameters | Done |
-| **Multiple Linear Regression** | Vectorized NumPy | Dot Products, Matrix Operations, Multi-Feature Scaling | Done |
-| **Logistic Regression** | Pure NumPy | Sigmoid Function, Binary Cross-Entropy Loss, Regularization | Next |
+## Topics & Progress
 
-## Setup & Usage
+### 1. Foundations (NumPy & Initial Scikit-Learn)
 
-1. **Clone the repository:**
+* **Linear Regression:** Univariate and multivariable implementations from scratch using NumPy (`linear regression.py`, `mulivariable_linear_regression.py`), cost function optimization via gradient descent, and feature scaling experiments (`Raw Square Feet vs. Price.py`, `thermal_throtling_numpy.py`).
+* **Scikit-Learn Comparisons:** Benchmarking custom NumPy implementations against `scikit-learn` (`using_Scikit_learn.py`, `thermal_throtling_scikit-learn.py`).
+* **Logistic Regression:** Binary classification cost function implementation (`cost_function.py`).
 
-   ```bash
-   git clone https://github.com/akshitverma-dev/Ml_learning.git
-   cd Ml_learning
-   ```
+### 2. Machine Learning with Scikit-Learn *(In Progress — Raschka)*
 
-2. **Create a virtual environment (recommended):**
+* **Perceptron & Linear Classifiers (`ML/Perceptron/`):** Implementing Rosenblatt's Perceptron and Adaline (Adaptive Linear Neurons) from scratch in NumPy and comparing with Scikit-Learn.
+* **Classifiers with Scikit-Learn:** Logistic Regression, Support Vector Machines (SVMs), Decision Trees, Random Forests, and K-Nearest Neighbors (KNN).
+* **Data Preprocessing & Dimensionality Reduction:** Feature scaling, feature selection, Principal Component Analysis (PCA), and Linear Discriminant Analysis (LDA).
+* **Model Evaluation & Pipelines:** Cross-validation, hyperparameter tuning, and scikit-learn `Pipeline` workflows.
 
-   ```bash
-   python -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
+### 3. Deep Learning with PyTorch *(Upcoming — Raschka)*
 
-3. **Install dependencies:**
+* Parallelizing neural network training with PyTorch (`torch.Tensor`, `Dataset`, `DataLoader`, `torch.nn`)
+* Deep Convolutional Neural Networks (CNNs) for image classification
+* Recurrent Neural Networks (RNNs) for sequential data
+* Transformers & attention mechanisms
+* Generative Adversarial Networks (GANs) and Graph Neural Networks (GNNs)
 
-   ```bash
-   pip install numpy pandas matplotlib scikit-learn
-   ```
+---
 
-4. **Run any script:**
+## Tech Stack
 
-   ```bash
-   python ML/Linear_Regression/<script_name>.py
-   ```
-
-## Core Resources
-
-* [Machine Learning Specialization — Andrew Ng](https://www.coursera.org/specializations/machine-learning-introduction)
-* [Learn PyTorch for Deep Learning — Daniel Bourke](https://www.learnpytorch.io/)
-* [Neural Networks: Zero to Hero — Andrej Karpathy](https://karpathy.ai/zero-to-hero.html)
-* [Stanford CS229 (Reference)](https://cs229.stanford.edu/)
+* **Language:** Python 3
+* **Core Libraries:** NumPy, Pandas, Matplotlib, Scikit-Learn, PyTorch
+* **Environment:** Linux (Fedora Workstation) / VS Code
