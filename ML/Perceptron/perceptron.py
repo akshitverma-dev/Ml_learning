@@ -8,7 +8,7 @@ class Perceptron:
     
     def fit(self, X, y):
         rgen = np.random.RandomState(self.rs)
-        self.w = rgen.normal(float= 0.0, scale=0.01, size=(X.shape[1]))
+        self.w = rgen.normal(loc= 0.0, scale=0.01, size=(X.shape[1]))
         self.b = np.float64(0.)
         
         self.errors = []
