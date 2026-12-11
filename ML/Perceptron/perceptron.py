@@ -15,7 +15,7 @@ class Perceptron:
         for _ in range(self.num_iters):
             error = 0
             for xi, target in zip(X,y):
-                update = (target - Perceptron.total(xi))*self.eta
+                update = (target - self.predict(xi))*self.eta
                 self.w += update*xi
                 self.b += update
                 error += int(update != 0)
@@ -26,4 +26,6 @@ class Perceptron:
         sumi = np.dot(X,self.w) + self.b
         return sumi
     
+    def predict(self,X):
+        return np.where(self.total(X) >= 0.0, 1, -1)
      
