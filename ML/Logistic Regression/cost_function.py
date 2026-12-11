@@ -1,7 +1,8 @@
 import numpy as np 
 import matplotlib.pyplot as plt
-X_train = np.array()
-y_train = np.array()
+X_train = np.array([0., 1, 2, 3, 4, 5],dtype=np.longdouble)
+y_train = np.array([0,  0, 0, 1, 1, 1],dtype=np.longdouble)
+
 def cost_function(X, y, w, b):
     z = np.dot(X,w) + b
     f_wb = 1/(1+np.exp((-1)*z))  
